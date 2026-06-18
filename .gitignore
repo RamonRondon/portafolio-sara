@@ -1,0 +1,4 @@
+# ponytail: minimal gitignore
+.DS_Store
+Thumbs.db
+*.pdf
